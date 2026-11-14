@@ -18,6 +18,7 @@
     {
       "binding": "DB",
       "database_name": "openinbox",
+      "database_id": "5610590f-d60b-477a-b0a3-9e2e0cbc3081",
       "migrations_dir": "src/worker/db/migrations"
     }
   ],
